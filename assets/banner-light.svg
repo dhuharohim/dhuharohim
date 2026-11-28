@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="192" viewBox="0 0 880 192" fill="none" role="img" aria-label="Muhammad Dhuha Rohim - Swiss Editorial Banner">
+  <style>
+    @keyframes floatCube { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+    @keyframes floatMid { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }
+    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes dashOrbit { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -48; } }
+    .cube-float { animation: floatCube 4s ease-in-out infinite; }
+    .slab-float { animation: floatMid 4s ease-in-out 0.35s infinite; }
+    .live-dot { animation: pulseDot 2s ease-in-out infinite; }
+    .orbit-ring { animation: dashOrbit 6s linear infinite; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="879" height="191" fill="#F5F3EE" stroke="#111110" stroke-width="1"/>
+  <rect x="1" y="1" width="878" height="4" fill="#E63222"/>
+
+  <!-- Masthead Strip -->
+  <rect x="28" y="17" width="8" height="8" fill="#E63222"/>
+  <text x="44" y="24.5" fill="#111110" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="0.1em">SWISS EDITION 2026 · PRIVATE TELEMETRY VERIFIED</text>
+  <circle class="live-dot" cx="378" cy="21" r="3" fill="#E63222"/>
+  <text x="852" y="24.5" text-anchor="end" fill="#6E6D66" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="9.5" font-weight="600">INDONESIA (UTC+7) · 2026-11-28</text>
+  <line x1="1" y1="36" x2="879" y2="36" stroke="#D5D1C8"/>
+
+  <!-- Left Typography -->
+  <text x="28" y="92" fill="#111110" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.035em">MUHAMMAD DHUHA ROHIM</text>
+  <text x="28" y="122" fill="#E63222" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.02em">SOFTWARE ENGINEER  /  IT PROJECT MANAGER @ ZESTHA VUTURA</text>
+  <text x="28" y="148" fill="#3A3A36" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13">Building internal ERP SaaS (HPZ One), multi-vendor commerce &amp; mobile systems.</text>
+  <text x="28" y="170" fill="#6E6D66" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="10.5">1,572 commits (12m) · 75/117 private repos (64%) · 51/52 active weeks</text>
+
+  <!-- Right 3D Kinetic Swiss Sculpture -->
+  <line x1="650" y1="36" x2="650" y2="191" stroke="#D5D1C8"/>
+  <line x1="690" y1="114" x2="840" y2="114" stroke="#D5D1C8" stroke-dasharray="2 3"/>
+  <line x1="765" y1="48" x2="765" y2="178" stroke="#D5D1C8" stroke-dasharray="2 3"/>
+  <ellipse class="orbit-ring" cx="765" cy="122" rx="64" ry="28" stroke="#111110" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="4 4"/>
+  <g>
+      <polygon points="721.0,144.0 765.0,164.0 765.0,172.0 721.0,152.0" fill="#DDD8CE"/>
+      <polygon points="765.0,164.0 809.0,144.0 809.0,152.0 765.0,172.0" fill="#BEB9AE"/>
+      <polygon points="765.0,124.0 809.0,144.0 765.0,164.0 721.0,144.0" fill="#FFFFFF"/>
+    </g>
+  <g class="slab-float">
+      <polygon points="733.0,118.0 765.0,133.0 765.0,143.0 733.0,128.0" fill="#4E4D47"/>
+      <polygon points="765.0,133.0 797.0,118.0 797.0,128.0 765.0,143.0" fill="#363531"/>
+      <polygon points="765.0,103.0 797.0,118.0 765.0,133.0 733.0,118.0" fill="#6A6861"/>
+    </g>
+  <g class="cube-float">
+      <polygon points="745.0,82.0 765.0,91.5 765.0,111.5 745.0,102.0" fill="#E63222"/>
+      <polygon points="765.0,91.5 785.0,82.0 785.0,102.0 765.0,111.5" fill="#B52014"/>
+      <polygon points="765.0,72.5 785.0,82.0 765.0,91.5 745.0,82.0" fill="#FF5647"/>
+    </g>
+</svg>
