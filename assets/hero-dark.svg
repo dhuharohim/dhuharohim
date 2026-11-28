@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="206" viewBox="0 0 880 206" fill="none" role="img" aria-label="Muhammad Dhuha Rohim - Software Engineer and IT Project Manager at Zestha Vutura">
+  <defs>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.15"/>
+    </linearGradient>
+    <radialGradient id="heroGlow" cx="85%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="60%" stop-color="#818CF8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0B0F17" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B" opacity="0.7"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="879" height="205" rx="14" fill="#0B0F17" stroke="#1F2937"/>
+  <rect x="1" y="1" width="878" height="204" rx="13.5" fill="url(#dotGrid)"/>
+  <rect x="1" y="1" width="878" height="204" rx="13.5" fill="url(#heroGlow)"/>
+  <rect x="1" y="1" width="878" height="3" rx="1.5" fill="url(#accentBar)"/>
+
+  <!-- Status Pill -->
+  <rect x="32" y="28" width="292" height="24" rx="12" fill="#0F2233" stroke="#1E3A5F"/>
+  <circle cx="46" cy="40" r="3.5" fill="#34D399"/>
+  <text x="58" y="44" fill="#7DD3FC" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.06em">PRIVATE TELEMETRY VERIFIED · LIVE</text>
+
+  <!-- Main Heading -->
+  <text x="32" y="92" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.02em">Muhammad Dhuha Rohim</text>
+
+  <!-- Dual Role -->
+  <text x="32" y="121" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600">Software Engineer</text>
+  <text x="175" y="121" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15.5">·</text>
+  <text x="190" y="121" fill="#818CF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600">IT Project Manager @ Zestha Vutura</text>
+
+  <!-- Tagline -->
+  <text x="32" y="150" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5">Building internal ERP SaaS, multi-vendor commerce, and cross-platform mobile systems.</text>
+  <text x="32" y="172" fill="#64748B" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11">Private-first workflow — verified metrics below include private &amp; dev branches.</text>
+
+  <!-- Right Spec Box -->
+  <rect x="626" y="28" width="222" height="148" rx="10" fill="#111827" stroke="#1F2937"/>
+  <text x="642" y="50" fill="#64748B" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.08em">PROFILE // METADATA</text>
+  <line x1="642" y1="60" x2="832" y2="60" stroke="#1F2937"/>
+
+  <text x="642" y="82" fill="#64748B" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">BASE</text>
+  <text x="706" y="82" fill="#CBD5E1" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="600">Indonesia (UTC+7)</text>
+
+  <text x="642" y="106" fill="#64748B" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">FOCUS</text>
+  <text x="706" y="106" fill="#CBD5E1" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="600">ERP · SaaS · Mobile</text>
+
+  <text x="642" y="130" fill="#64748B" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">PRIVATE</text>
+  <text x="706" y="130" fill="#38BDF8" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700">75 / 117 repos (64%)</text>
+
+  <text x="642" y="154" fill="#64748B" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">SYNCED</text>
+  <text x="706" y="154" fill="#94A3B8" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">2026-11-28</text>
+</svg>

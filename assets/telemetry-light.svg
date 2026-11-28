@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="248" viewBox="0 0 880 248" fill="none" role="img" aria-label="Engineering Telemetry and Language DNA across all private and public repositories">
+  <rect x="0.5" y="0.5" width="879" height="247" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+
+  <!-- Left Header -->
+  <text x="32" y="38" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.02em">ENGINEERING TELEMETRY</text>
+  <text x="32" y="53" fill="#94A3B8" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">Owned + Collaborator · All Active Branches</text>
+
+  
+  <rect x="32" y="66" width="186" height="72" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="46" y="86" fill="#94A3B8" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.08em">COMMITS (12M)</text>
+  <text x="46" y="112" fill="#0284C7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.02em">1,572</text>
+  <text x="46" y="128" fill="#64748B" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10">1,491 private · incl. dev</text>
+  <rect x="232" y="66" width="186" height="72" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="246" y="86" fill="#94A3B8" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.08em">REPOSITORIES</text>
+  <text x="246" y="112" fill="#4F46E5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.02em">117</text>
+  <text x="246" y="128" fill="#64748B" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10">75 private · 42 public</text>
+  <rect x="32" y="152" width="186" height="72" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="46" y="172" fill="#94A3B8" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.08em">PRIVATE CODEBASE</text>
+  <text x="46" y="198" fill="#059669" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.02em">64%</text>
+  <text x="46" y="214" fill="#64748B" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10">72 active repos (12m)</text>
+  <rect x="232" y="152" width="186" height="72" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="246" y="172" fill="#94A3B8" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.08em">DELIVERY CADENCE</text>
+  <text x="246" y="198" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.02em">51/52w</text>
+  <text x="246" y="214" fill="#64748B" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10">211 active coding days</text>
+
+  <!-- Vertical Divider -->
+  <line x1="444" y1="24" x2="444" y2="224" stroke="#E2E8F0"/>
+
+  <!-- Right Header -->
+  <text x="468" y="38" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.02em">LANGUAGE DNA</text>
+  <text x="468" y="53" fill="#94A3B8" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">Weighted Codebase Footprint (117 Repos)</text>
+
+  <g>
+    <rect x="468" y="66" width="191" height="10" rx="3" fill="#818CF8"/>
+    <rect x="661" y="66" width="122" height="10" rx="3" fill="#FBBF24"/>
+    <rect x="785" y="66" width="39" height="10" rx="3" fill="#38BDF8"/>
+    <rect x="826" y="66" width="19" height="10" rx="3" fill="#2DD4BF"/>
+    <rect x="847" y="66" width="2" height="10" rx="3" fill="#FB923C"/>
+    <rect x="851" y="66" width="0" height="10" rx="3" fill="#A78BFA"/>
+  </g>
+  <g>
+    <circle cx="474" cy="98" r="4" fill="#818CF8"/>
+    <text x="488" y="102" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600">PHP</text>
+    <rect x="616" y="94" width="148" height="6" rx="3" fill="#E2E8F0"/>
+    <rect x="616" y="94" width="75" height="6" rx="3" fill="#818CF8"/>
+    <text x="848" y="102" text-anchor="end" fill="#64748B" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">50.7%</text>
+    <circle cx="474" cy="121" r="4" fill="#FBBF24"/>
+    <text x="488" y="125" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600">JavaScript</text>
+    <rect x="616" y="117" width="148" height="6" rx="3" fill="#E2E8F0"/>
+    <rect x="616" y="117" width="48" height="6" rx="3" fill="#FBBF24"/>
+    <text x="848" y="125" text-anchor="end" fill="#64748B" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">32.6%</text>
+    <circle cx="474" cy="144" r="4" fill="#38BDF8"/>
+    <text x="488" y="148" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600">TypeScript</text>
+    <rect x="616" y="140" width="148" height="6" rx="3" fill="#E2E8F0"/>
+    <rect x="616" y="140" width="16" height="6" rx="3" fill="#38BDF8"/>
+    <text x="848" y="148" text-anchor="end" fill="#64748B" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">10.8%</text>
+    <circle cx="474" cy="167" r="4" fill="#2DD4BF"/>
+    <text x="488" y="171" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600">Dart</text>
+    <rect x="616" y="163" width="148" height="6" rx="3" fill="#E2E8F0"/>
+    <rect x="616" y="163" width="8" height="6" rx="3" fill="#2DD4BF"/>
+    <text x="848" y="171" text-anchor="end" fill="#64748B" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">5.6%</text>
+    <circle cx="474" cy="190" r="4" fill="#FB923C"/>
+    <text x="488" y="194" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600">Astro</text>
+    <rect x="616" y="186" width="148" height="6" rx="3" fill="#E2E8F0"/>
+    <rect x="616" y="186" width="4" height="6" rx="3" fill="#FB923C"/>
+    <text x="848" y="194" text-anchor="end" fill="#64748B" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">0.2%</text>
+    <circle cx="474" cy="213" r="4" fill="#A78BFA"/>
+    <text x="488" y="217" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600">Python</text>
+    <rect x="616" y="209" width="148" height="6" rx="3" fill="#E2E8F0"/>
+    <rect x="616" y="209" width="4" height="6" rx="3" fill="#A78BFA"/>
+    <text x="848" y="217" text-anchor="end" fill="#64748B" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">0.1%</text>
+  </g>
+</svg>
